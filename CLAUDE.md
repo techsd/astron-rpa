@@ -100,7 +100,7 @@ cd backend/ai-service && python run.py
 **Format code:**
 ```bash
 make fmt                    # Format all (TS, Java, Python)
-make fmt-typescript         # Format frontend
+make fmt-ts                 # Format frontend
 make fmt-java              # Format Java backend
 make fmt-python            # Format Python backend (ruff)
 ```
@@ -108,7 +108,7 @@ make fmt-python            # Format Python backend (ruff)
 **Check code quality:**
 ```bash
 make check                  # Check all
-make check-typescript       # Frontend type checking + ESLint
+make check-ts               # Frontend type checking + ESLint
 make check-java            # Java checkstyle, SpotBugs, PMD
 make check-python          # Python ruff format & lint checks
 ```
@@ -177,7 +177,7 @@ docker compose logs -f      # Stream logs
 2. Run `pnpm dev:web` for development
 3. Write tests in `*.test.ts` or `.spec.ts`
 4. Run `pnpm test:run` before committing
-5. Format with `make fmt-typescript`
+5. Format with `make fmt-ts`
 
 ### Modifying a Backend Service
 1. Edit code in `backend/robot-service/` (or ai-service, etc.)
